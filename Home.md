@@ -1,5 +1,5 @@
 # Welcome to the 3D-omni-direction-rover-stepper wiki!
-This is the **Rover team which is included in the project of University of Adelaide Summer Intership 2019.
+This is the *Rover team which is included in the project of University of Adelaide Summer Intership 2019.
 
 ## The rover team
 This team is divided into two parts, including the PCB design and system setup. 
